@@ -100,7 +100,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Open Fda Agentic Access](https://apis.io/agentic-access/open-fda/open-fda-agentic-access/)
+- [openFDA Agentic Access](https://apis.io/agentic-access/open-fda/open-fda-agentic-access/)
 
 #### JSON Schema (9)
 
@@ -134,7 +134,7 @@ Example requests and responses.
 - [Drug Label](https://apis.io/examples/open-fda/drug-label/)
 - [Food Adverse Event](https://apis.io/examples/open-fda/food-adverse-event/)
 - [Food Enforcement Recall](https://apis.io/examples/open-fda/food-enforcement-recall/)
-- [Open Fda Drug Event Example](https://apis.io/examples/open-fda/open-fda-drug-event-example/)
+- [openFDA Drug Event Example](https://apis.io/examples/open-fda/open-fda-drug-event-example/)
 - [Substance Data](https://apis.io/examples/open-fda/substance-data/)
 - [Tobacco Problem](https://apis.io/examples/open-fda/tobacco-problem/)
 
@@ -149,31 +149,31 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Open Fda Domain Security](https://apis.io/security/open-fda/open-fda-domain-security/)
+- [openFDA Domain Security](https://apis.io/security/open-fda/open-fda-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Open Fda Plans Pricing](https://apis.io/plans/open-fda/open-fda-plans-pricing/)
+- [openFDA Plans Pricing](https://apis.io/plans/open-fda/open-fda-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Open Fda Rate Limits](https://apis.io/rate-limits/open-fda/open-fda-rate-limits/)
+- [openFDA Rate Limits](https://apis.io/rate-limits/open-fda/open-fda-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Open Fda Finops](https://apis.io/finops/open-fda/open-fda-finops/)
+- [openFDA Finops](https://apis.io/finops/open-fda/open-fda-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://open.fda.gov/)
+- [Website](https://open.fda.gov)
 - [Documentation](https://open.fda.gov/apis/)
 - [Getting started](https://open.fda.gov/apis/try-the-api/)
 - [API reference](https://open.fda.gov/apis/query-parameters/)
@@ -181,24 +181,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://open.fda.gov/updates/)
 - [Blog](https://open.fda.gov/about/updates/)
 - [Terms of service](https://open.fda.gov/terms/)
-- [Privacy policy](https://www.fda.gov/about-website/website-policies)
 - [GitHub](https://github.com/FDA)
 - [Status](https://open.fda.gov/about/status/)
 
 ## API Evangelist rating
 
-**Kin Score 39.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 21.2 |
+| Contract quality | 25.2 |
 | Contract governance | 21.2 |
-| Operational transparency | 44.7 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 28.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 9.1** — agent-aware
+**Agent readiness 8.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,6 +220,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.6** — Government & Public Sector
 

@@ -145,10 +145,11 @@ Spectral rulesets for the provider's contracts.
 - [openFDA — jsonschema rules](https://apis.io/rules/open-fda/open-fda-jsonschema-spectral-rules/)
 - [openFDA API Rules](https://apis.io/rules/open-fda/open-fda-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [openFDA Authentication](https://apis.io/security/open-fda/open-fda-authentication/)
 - [openFDA Domain Security](https://apis.io/security/open-fda/open-fda-domain-security/)
 
 #### Plans and pricing (1)
